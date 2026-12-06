@@ -26,7 +26,8 @@
       "Sources/SwiftAIGroq/GroqModels.swift",
       "Sources/SwiftAIGroq/GroqProvider.swift",
       "Sources/SwiftAIGroq/GroqProviderOptions.swift",
-      "Sources/SwiftAIGroq/GroqTranscriptionModel.swift"
+      "Sources/SwiftAIGroq/GroqTranscriptionModel.swift",
+      "Sources/SwiftAIGroq/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIGroqTests/FixtureDownloadTransport.swift",
