@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-groq",
-  "version": "1.4.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.4.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/groq request identity to 4.0.95.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/groq request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-groq",
   "upstream": [
     {
       "name": "@ai-sdk/groq",
-      "reviewedVersion": "4.0.95",
+      "reviewedVersion": "4.0.102",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.groq`, `GroqLanguageModel`, `GroqTranscriptionModel`, `GroqProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-groq/Porting/map.json and the package test suite. Matching-release comparison for 4.0.95 to 4.0.102.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-50l26ev0zC8z2Paslj1f/afAYnImnU9Hfq64LAw1Y9OMJxsxjrFQk5AnoSvStSTqxoYriyp2ApsglcWUu4RjdA==",
-      "sourceRef": "npm:@ai-sdk/groq@4.0.95",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-Ix/cbHuQB3ug5igZDsjSIMWVu2vRzV8c820TLT1u+kVgIRPvePIhzgdk20qVqCwS94pXDN6xcNKMrXyu/tgReg==",
+      "sourceRef": "npm:@ai-sdk/groq@4.0.102",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/groq request identity to 4.0.95."
+      "contractReview": "Update the request identity. The release changes provider option inference in TypeScript. The native options and the published model entries have the same runtime contract."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -74,7 +74,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-groq/Sources/SwiftAIGroq/GroqProvider.swift",
-      "sha256": "418d387efd2ed229f095bad909ec3d44f48a1127092cea48d44de4fe77b991df"
+      "sha256": "cadd4fc05d49f26ad3181d91ee10ecebba1fe917ba8192f5ce7cdbfbf00b3e4d"
     },
     {
       "canonicalPath": "Packages/swift-ai-groq/Sources/SwiftAIGroq/GroqProviderOptions.swift",
@@ -94,7 +94,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-groq/Tests/SwiftAIGroqTests/GroqProviderTests.swift",
-      "sha256": "055a478d978397544abc5309f8c146c38699dfd9f67006e29863103d22009896"
+      "sha256": "2a7f395051c4f056425be2b62aa82862e8bb7b8576574097f9ac321cbfd99a62"
     },
     {
       "canonicalPath": "Packages/swift-ai-groq/Tests/SwiftAIGroqTests/GroqStreamingAndTranscriptionTests.swift",
